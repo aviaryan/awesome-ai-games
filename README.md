@@ -130,6 +130,12 @@ Inspired by Super Smash Bros. Melee/Brawl-style fighter BR. Browser battle royal
 
 Inspired by Pong. Starts as classic Pong, then escalates into a cutscene and wilder 4D mechanics; built with Fable 5.2. Possible launch: ~2026-11-11. Source: [Tweet](https://x.com/photonstorm/status/2120330010112434313)
 
+#### [Goku: Four-Star Road](https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8)
+
+<img src="images/goku-four-star-road.webp" width="512" alt="Goku: Four-Star Road gameplay">
+
+Inspired by Dragon Ball (Red Ribbon Army saga). Browser 3D action game: fight through Muscle Tower, Sergeant Metallic, Ninja Murasaki and Android 8 with the Power Pole, flying kicks and Kamehameha. Made with Fable 5.2, Three.js and Crayon. Possible launch: ~2026-11-15. Source: [Tweet](https://x.com/aniketjart/status/2122187531840368658)
+
 <a name="originals" id="originals"></a>
 ## 🥳 Originals
 
@@ -240,6 +246,12 @@ Original cel-shaded city skatepark. Tricks/combos; Score Attack; Color Mode / Fr
 <img src="images/claybound.webp" width="512" alt="Claybound gameplay">
 
 Original clay-styled 3D platformer. Levels, coins, and hazards; Three.js. Possible launch: ~2026-09-26. Source: [Tweet](https://x.com/threejs/status/2103709424271687813)
+
+#### [Voidlight Depths](https://kevintngo.github.io/voidlight/)
+
+<img src="images/voidlight-depths.webp" width="512" alt="Voidlight Depths gameplay">
+
+Isometric space dungeon crawler in a single 164kB HTML file, with every model, texture and sound generated in code. Made with Fable 5.2. Possible launch: ~2026-11-26. Source: [Tweet](https://x.com/kevin_t_ngo/status/2125982976483975534)
 
 ## Related Lists
 
