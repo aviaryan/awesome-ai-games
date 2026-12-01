@@ -256,6 +256,7 @@ Isometric space dungeon crawler in a single 164kB HTML file, with every model, t
 ## Related Lists
 
 * [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) - Games built mostly with AI, grouped by genre with the AI tools & frameworks behind each.
+* [RespawnStack](https://respawnstack.com) - Free directory of pricing, commercial-use and ownership terms for AI game-dev tools (source-cited).
 
 <a name="contributing" id="contributing"></a>
 ## 🤝 Contributing
