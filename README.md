@@ -256,6 +256,7 @@ Isometric space dungeon crawler in a single 164kB HTML file, with every model, t
 ## Related Lists
 
 * [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) - Games built mostly with AI, grouped by genre with the AI tools & frameworks behind each.
+- [Playherdict](https://playherdict.com/) - Play Herdict free online: guess what most people say across 7 daily sheep slider questions, 4 free packs (no $1.
 
 <a name="contributing" id="contributing"></a>
 ## 🤝 Contributing
