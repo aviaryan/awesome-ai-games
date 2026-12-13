@@ -256,6 +256,7 @@ Isometric space dungeon crawler in a single 164kB HTML file, with every model, t
 ## Related Lists
 
 * [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) - Games built mostly with AI, grouped by genre with the AI tools & frameworks behind each.
+- [Qbdimes](https://qbdimes.com/) - Play QB Dimes online free: read NFL defenses in Daily 5, grind Unlimited Mode with No-INT streaks, master Anti-Blitz Drills, and aim for a 158.
 
 <a name="contributing" id="contributing"></a>
 ## 🤝 Contributing
