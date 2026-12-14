@@ -256,6 +256,7 @@ Isometric space dungeon crawler in a single 164kB HTML file, with every model, t
 ## Related Lists
 
 * [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) - Games built mostly with AI, grouped by genre with the AI tools & frameworks behind each.
+- [Kegillion](https://kegillion.com/) - Play free daily 7-prompt rare-answer college trivia (25s each) or endless Kegillion Unlimited rounds across 10 packs—no login, no paywall.
 
 <a name="contributing" id="contributing"></a>
 ## 🤝 Contributing
