@@ -256,6 +256,7 @@ Isometric space dungeon crawler in a single 164kB HTML file, with every model, t
 ## Related Lists
 
 * [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) - Games built mostly with AI, grouped by genre with the AI tools & frameworks behind each.
+* [100 AI Games](https://100aigames.com) - Curated directory of free browser games built with AI tools like Claude, Cursor and Codex.
 
 <a name="contributing" id="contributing"></a>
 ## 🤝 Contributing
