@@ -253,6 +253,12 @@ Original clay-styled 3D platformer. Levels, coins, and hazards; Three.js. Possib
 
 Isometric space dungeon crawler in a single 164kB HTML file, with every model, texture and sound generated in code. Made with Fable 5.2. Possible launch: ~2026-11-26. Source: [Tweet](https://x.com/kevin_t_ngo/status/2125982976483975534)
 
+#### [Eyebrow Salon Games](https://salonsim.games/)
+
+<img src="images/eyebrow-salon-games.webp" width="512" alt="Eyebrow Salon Games gameplay">
+
+Original 3D eyebrow salon: thread, wax, pluck, comb, trim or tint individual 3D hairs on eight cartoon clients; includes a One Pull wax challenge. Vanilla JS / Three.js. Possible launch: ~2026-12-30. Source: [itch.io listing](https://salonsimgames.itch.io/eyebrow-salon-games)
+
 ## Related Lists
 
 * [Awesome AI-Built Games](https://github.com/lappemic/awesome-ai-built-games) - Games built mostly with AI, grouped by genre with the AI tools & frameworks behind each.
